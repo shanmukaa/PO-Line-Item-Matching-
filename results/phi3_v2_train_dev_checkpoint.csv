@@ -1,0 +1,255 @@
+line_id,json_valid,inference_time_sec,raw_response,error,predicted_product_type,predicted_material,predicted_size,predicted_length,predicted_grade,predicted_finish
+L3000795,True,4.97,"```json
+{
+  ""product_type"": ""HEX FLG BLT"",
+  ""material"": ""SS"",
+  ""size"": ""M16"",
+  ""length"": ""50MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}
+```",,HEX FLG BLT,SS,M16,50MM,NOT STATED,NOT STATED
+L3161981,True,5.552,"```json
+{
+  ""product_type"": ""Safety Glasses"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Anti-Scratch""
+}
+```",,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch
+L3014621,True,4.535,"```json
+{
+  ""product_type"": ""O-RING"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}
+```",,O-RING,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+L3145091,True,4.81,"```json
+{
+  ""product_type"": ""flange bolt"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M12-1.75"",
+  ""length"": ""40 mm"",
+  ""grade"": ""8.8"",
+  ""finish"": ""NOT STATED""
+}
+```",,flange bolt,NOT STATED,M12-1.75,40 mm,8.8,NOT STATED
+L3001235,True,4.537,"```json
+{
+  ""product_type"": ""Sheet Metal Screw"",
+  ""material"": ""Carbon Steel"",
+  ""size"": ""M10"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""CS"",
+  ""finish"": ""Plain""
+}
+```",,Sheet Metal Screw,Carbon Steel,M10,NOT STATED,CS,Plain
+L3105328,False,5.503,"```json
+{
+  ""product_type"": ""HEX FLG BLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1/2-13"",
+  ""length"": ""3.5IN"",
+  ""grade"": ""NOT STATED"",
+ house_type"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}
+```",Expecting property name enclosed in double quotes: line 7 column 2 (char 130),,,,,,
+L3075444,True,4.778,"```json
+{
+  ""product_type"": ""SERR FLANGE BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M6X1.0"",
+  ""length"": ""25"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLAIN""
+}
+```",,SERR FLANGE BOLT,NOT STATED,M6X1.0,25,NOT STATED,PLAIN
+L3067863,True,4.305,"```json
+{
+  ""product_type"": ""Gloves"",
+  ""material"": ""Nitrile"",
+  ""size"": ""6 MIL"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLUE""
+}
+```",,Gloves,Nitrile,6 MIL,NOT STATED,NOT STATED,BLUE
+L3155340,True,5.43,"```json
+{
+  ""product_type"": ""cap screw"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""16 mm M10"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}
+```",,cap screw,NOT STATED,16 mm M10,NOT STATED,NOT STATED,NOT STATED
+L3154227,True,4.403,"```json
+{
+  ""product_type"": ""flap disc"",
+  ""material"": ""alox"",
+  ""size"": ""115 mm"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}
+```",,flap disc,alox,115 mm,NOT STATED,NOT STATED,NOT STATED
+L3078045,True,5.263,"```json
+{
+  ""product_type"": ""HEX HD CAP SCREW"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""3/8-16"",
+  ""length"": ""2-1/2 LG"",
+  ""grade"": ""GR5"",
+  ""finish"": ""ZN""
+}
+```",,HEX HD CAP SCREW,NOT STATED,3/8-16,2-1/2 LG,GR5,ZN
+L3020794,True,4.826,"```json
+{
+  ""product_type"": ""HEX CAP SCR"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""7/16"",
+  ""length"": ""2.5"",
+  ""grade"": ""GR 5"",
+  ""finish"": ""YEL ZN""
+}
+```",,HEX CAP SCR,NOT STATED,7/16,2.5,GR 5,YEL ZN
+L3086044,True,5.031,"```json
+{
+  ""product_type"": ""bolt"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M24"",
+  ""length"": ""X100MM"",
+  ""grade"": ""CL 10.9"",
+  ""finish"": ""NOT STATED""
+}
+```",,bolt,NOT STATED,M24,X100MM,CL 10.9,NOT STATED
+L3089526,True,5.063,"```json
+{
+  ""product_type"": ""Flap Disc"",
+  ""material"": ""Zirconium"",
+  ""size"": ""4-1/2\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""60 Grit"",
+  ""finish"": ""NOT STATED""
+}
+```",,Flap Disc,Zirconium,"4-1/2""",NOT STATED,60 Grit,NOT STATED
+L3026049,True,5.085,"```json
+{
+  ""product_type"": ""Hex Flange Bolt"",
+  ""material"": ""Steel"",
+  ""size"": ""M16x2.0"",
+  ""length"": ""20 mm"",
+  ""grade"": ""Class 10.9"",
+  ""finish"": ""Zinc Plated""
+}
+```",,Hex Flange Bolt,Steel,M16x2.0,20 mm,Class 10.9,Zinc Plated
+L3080801,True,4.562,"```json
+{
+  ""product_type"": ""LANGE BOLT"",
+  ""material"": ""STEEL"",
+  ""size"": ""3/8NC"",
+  ""length"": ""5IN"",
+  ""grade"": ""GR8"",
+  ""finish"": ""BLK""
+}
+```",,LANGE BOLT,STEEL,3/8NC,5IN,GR8,BLK
+L3103841,True,4.933,"```json
+{
+  ""product_type"": ""ZIP TIE"",
+  ""material"": ""NYLON NATURAL"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""120 LB"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}
+```",,ZIP TIE,NYLON NATURAL,NOT STATED,120 LB,NOT STATED,NOT STATED
+L3007623,True,5.002,"```json
+{
+  ""product_type"": ""FlapDisc"",
+  ""material"": ""Aluminium"",
+  ""size"": ""115 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""60 Grit"",
+  ""finish"": ""Oxide Type 29""
+}
+```",,FlapDisc,Aluminium,115 MM,NOT STATED,60 Grit,Oxide Type 29
+L3132745,False,6.923,"```json
+{
+  ""product_type"": ""Safety Glasses"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+ Atlantic Ocean
+
+IMPORTANT RULES:
+- Extract only information supported by the description.
+- If an attribute is absent or cannot be identified reliably, return ""NOT STATED"".
+- Do not infer missing specifications from general product knowledge.
+- Ignore pack quantities, order quantities and packaging instructions.
+- Do not invent spelling",Expecting property name enclosed in double quotes: line 5 column 2 (char 91),,,,,,
+L3023135,True,4.912,"```json
+{
+  ""product_type"": ""SAEFTY GLASSES"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}
+```",,SAEFTY GLASSES,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED
+L3052744,True,4.888,"```json
+{
+  ""product_type"": ""Flap Wheel"",
+  ""material"": ""Zirconia"",
+  ""size"": ""115 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""60 Grit"",
+  ""finish"": ""ZRCONIA""
+}
+```",,Flap Wheel,Zirconia,115 MM,NOT STATED,60 Grit,ZRCONIA
+L3023982,True,4.84,"```json
+{
+  ""product_type"": ""flange bolt"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""5/8-11 UNC"",
+  ""length"": ""1 inch"",
+  ""grade"": ""GR 5"",
+  ""finish"": ""plain""
+}
+```",,flange bolt,NOT STATED,5/8-11 UNC,1 inch,GR 5,plain
+L3110410,True,5.903,"```json
+{
+  ""product_type"": ""ALLTHREAD #10 UNC X 72IN G8 ALY STL Z/P"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""72IN"",
+  ""grade"": ""G8"",
+  ""finish"": ""ALY STL Z/P""
+}
+```",,ALLTHREAD #10 UNC X 72IN G8 ALY STL Z/P,NOT STATED,NOT STATED,72IN,G8,ALY STL Z/P
+L3111487,True,4.861,"```json
+{
+  ""product_type"": ""HEX NUT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""3/8-16"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""GR2"",
+  ""finish"": ""PLAIN""
+}
+```",,HEX NUT,NOT STATED,3/8-16,NOT STATED,GR2,PLAIN
+L3030573,True,4.934,"```json
+{
+  ""product_type"": ""Safety Valve"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Anti-fog, Clear""
+}
+```",,Safety Valve,NOT STATED,NOT STATED,NOT STATED,NOT STATED,"Anti-fog, Clear"

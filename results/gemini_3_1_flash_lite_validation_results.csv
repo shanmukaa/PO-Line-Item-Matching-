@@ -1,0 +1,1409 @@
+line_id,raw_description,json_valid,inference_time_sec,raw_response,error,final_product_type,final_material,final_size,final_length,final_grade,final_finish
+L3185513,"O-Ring, Dash -023, EPDM, 70A Durometer, 100/Pk",True,0.8266468048095703,"{
+  ""product_type"": ""O-Ring"",
+  ""material"": ""EPDM"",
+  ""size"": ""Dash -023"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""70A Durometer"",
+  ""finish"": ""NOT STATED""
+}",,O-Ring,EPDM,Dash -023,NOT STATED,70A Durometer,NOT STATED
+L3195474,"REQ: RING TERM, YELLOW, 12-10 AWG, NYLON",True,0.7264318466186523,"{
+  ""product_type"": ""RING TERM"",
+  ""material"": ""NYLON"",
+  ""size"": ""12-10 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""YELLOW""
+}",,RING TERM,NYLON,12-10 AWG,NOT STATED,NOT STATED,YELLOW
+L3168490,"FLANGE BOLT, M 14, 100MM LG, CS, BLACK OXIDE",True,0.7177212238311768,"{
+  ""product_type"": ""FLANGE BOLT"",
+  ""material"": ""CS"",
+  ""size"": ""M 14"",
+  ""length"": ""100MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLACK OXIDE""
+}",,FLANGE BOLT,CS,M 14,100MM,NOT STATED,BLACK OXIDE
+L3178353,JOBBER HI SPEED STL 4/64 IN,True,0.8920762538909912,"{
+  ""product_type"": ""JOBBER DRILL BIT"",
+  ""material"": ""HI SPEED STL"",
+  ""size"": ""4/64 IN"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,JOBBER DRILL BIT,HI SPEED STL,4/64 IN,NOT STATED,NOT STATED,NOT STATED
+L3207455,SAFETY GLASSES ANTI-FOG PC,True,0.667595624923706,"{
+  ""product_type"": ""SAFETY GLASSES"",
+  ""material"": ""PC"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""ANTI-FOG""
+}",,SAFETY GLASSES,PC,NOT STATED,NOT STATED,NOT STATED,ANTI-FOG
+L3173225,Req: Fw Sae Pln 1,True,0.5888955593109131,"{
+  ""product_type"": ""Fw"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""Sae"",
+  ""finish"": ""Pln""
+}",,Fw,NOT STATED,NOT STATED,NOT STATED,Sae,Pln
+L3198015,SPECS SAFETY PC AMBER,True,0.9139742851257324,"{
+  ""product_type"": ""SAFETY PC"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""AMBER""
+}",,SAFETY PC,NOT STATED,NOT STATED,NOT STATED,NOT STATED,AMBER
+L3175085,"GLOVES NITRILE, 2XL, NITRILE, BLACK",True,13.71025800704956,"{
+  ""product_type"": ""GLOVES"",
+  ""material"": ""NITRILE"",
+  ""size"": ""2XL"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLACK""
+}",,GLOVES,NITRILE,2XL,NOT STATED,NOT STATED,BLACK
+L3202126,"SMS, #10, X 1/2IN, PAN HEAD PHILLIPS, CS, UNPLATED",True,0.8530783653259277,"{
+  ""product_type"": ""SMS"",
+  ""material"": ""CS"",
+  ""size"": ""#10"",
+  ""length"": ""1/2IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,SMS,CS,#10,1/2IN,NOT STATED,UNPLATED
+L3192766,"HEX CAPSCREW 5/8""-11 1-1/2"" LG G8 ALY STL BO",True,3.7330074310302734,"{
+  ""product_type"": ""HEX CAPSCREW"",
+  ""material"": ""ALY STL"",
+  ""size"": ""5/8\""-11"",
+  ""length"": ""1-1/2\"""",
+  ""grade"": ""G8"",
+  ""finish"": ""BO""
+}",,HEX CAPSCREW,ALY STL,"5/8""-11","1-1/2""",G8,BO
+L3175754,"soc cap, m10 x 1.5, 70mm lg, a2, s/s, plin",True,0.812385082244873,"{
+  ""product_type"": ""soc cap"",
+  ""material"": ""a2 s/s"",
+  ""size"": ""m10 x 1.5"",
+  ""length"": ""70mm"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""plin""
+}",,soc cap,a2 s/s,m10 x 1.5,70mm,NOT STATED,plin
+L3166591,"flg bolt, m16, x 80, cl 10.9, yel zn",True,0.5806167125701904,"{
+  ""product_type"": ""flg bolt"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""m16"",
+  ""length"": ""80"",
+  ""grade"": ""cl 10.9"",
+  ""finish"": ""yel zn""
+}",,flg bolt,NOT STATED,m16,80,cl 10.9,yel zn
+L3175166,"CARR BOLT, 1-8UNC, X6"", G8, ALLOY",True,0.6226427555084229,"{
+  ""product_type"": ""CARR BOLT"",
+  ""material"": ""ALLOY"",
+  ""size"": ""1-8UNC"",
+  ""length"": ""6\"""",
+  ""grade"": ""G8"",
+  ""finish"": ""NOT STATED""
+}",,CARR BOLT,ALLOY,1-8UNC,"6""",G8,NOT STATED
+L3193941,Serr Lfange Bolt S/S Unplated X .75 Lg 1/2Nc,True,1.6177339553833008,"{
+  ""product_type"": ""Serr Lfange Bolt"",
+  ""material"": ""S/S"",
+  ""size"": ""1/2Nc"",
+  ""length"": "".75"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Unplated""
+}",,Serr Lfange Bolt,S/S,1/2Nc,.75,NOT STATED,Unplated
+L3169011,HEX HD CAP SCREW M 5 X 12 MM A2 STNLS UNPLATED,True,1.9100422859191895,"{
+  ""product_type"": ""HEX HD CAP SCREW"",
+  ""material"": ""A2 STNLS"",
+  ""size"": ""M 5"",
+  ""length"": ""12 MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,HEX HD CAP SCREW,A2 STNLS,M 5,12 MM,NOT STATED,UNPLATED
+L3190302,"ENDMILL, UNCOATED, 4 FLUTE, HSS, 1/4""",True,2.463780164718628,"{
+  ""product_type"": ""ENDMILL"",
+  ""material"": ""HSS"",
+  ""size"": ""1/4\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNCOATED""
+}",,ENDMILL,HSS,"1/4""",NOT STATED,NOT STATED,UNCOATED
+L3200982,"ZIP TIE, 300 MM, 120 LB, NYL, NATURAL",True,0.8869383335113525,"{
+  ""product_type"": ""ZIP TIE"",
+  ""material"": ""NYL"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""300 MM"",
+  ""grade"": ""120 LB"",
+  ""finish"": ""NATURAL""
+}",,ZIP TIE,NYL,NOT STATED,300 MM,120 LB,NATURAL
+L3199589,nitrile gloves l 6 mil nitrile,True,0.6561193466186523,"{
+  ""product_type"": ""nitrile gloves"",
+  ""material"": ""nitrile"",
+  ""size"": ""l"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""6 mil"",
+  ""finish"": ""NOT STATED""
+}",,nitrile gloves,nitrile,l,NOT STATED,6 mil,NOT STATED
+L3175845,hx cap screw .375-16 gr5 zy,True,0.6752612590789795,"{
+  ""product_type"": ""hx cap screw"",
+  ""material"": ""NOT STATED"",
+  ""size"": "".375-16"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""gr5"",
+  ""finish"": ""zy""
+}",,hx cap screw,NOT STATED,.375-16,NOT STATED,gr5,zy
+L3179349,SAFETY GLASSES ANTI-FOG/ANTI-SCRATCH INDOOR/OUTDOOR PC,True,0.6869268417358398,"{
+  ""product_type"": ""SAFETY GLASSES"",
+  ""material"": ""PC"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""ANTI-FOG/ANTI-SCRATCH""
+}",,SAFETY GLASSES,PC,NOT STATED,NOT STATED,NOT STATED,ANTI-FOG/ANTI-SCRATCH
+L3192934,"flapdisc, 4-1/2 in, 120 grit, alum oxide, type 29",True,1.2426624298095703,"{
+  ""product_type"": ""flapdisc"",
+  ""material"": ""alum oxide"",
+  ""size"": ""4-1/2 in"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""120 grit"",
+  ""finish"": ""NOT STATED""
+}",,flapdisc,alum oxide,4-1/2 in,NOT STATED,120 grit,NOT STATED
+L3178011,"end mill, 1/4 in, 2 flute, ialn",True,1.093101978302002,"{
+  ""product_type"": ""end mill"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1/4 in"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""ialn""
+}",,end mill,NOT STATED,1/4 in,NOT STATED,NOT STATED,ialn
+L3172233,"DRILL BIT, SOLID CARB, 6.5 MM",True,0.5860605239868164,"{
+  ""product_type"": ""DRILL BIT"",
+  ""material"": ""SOLID CARB"",
+  ""size"": ""6.5 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,DRILL BIT,SOLID CARB,6.5 MM,NOT STATED,NOT STATED,NOT STATED
+L3175167,"RING TERM, 16-14 AWG, BLUE",True,0.6854238510131836,"{
+  ""product_type"": ""RING TERM"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""16-14 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLUE""
+}",,RING TERM,NOT STATED,16-14 AWG,NOT STATED,NOT STATED,BLUE
+L3167847,JOBBER 8/64 IN CARBIDE,True,0.9152960777282715,"{
+  ""product_type"": ""JOBBER"",
+  ""material"": ""CARBIDE"",
+  ""size"": ""8/64 IN"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,JOBBER,CARBIDE,8/64 IN,NOT STATED,NOT STATED,NOT STATED
+L3205045,FLAP WHEEL 60 GRIT 125 MM AO TYPE 29 BOX 10,True,0.9323790073394775,"{
+  ""product_type"": ""FLAP WHEEL"",
+  ""material"": ""AO"",
+  ""size"": ""125 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""60 GRIT"",
+  ""finish"": ""NOT STATED""
+}",,FLAP WHEEL,AO,125 MM,NOT STATED,60 GRIT,NOT STATED
+L3202112,DISP GLOVES S 6 MIL NITRILE BLUE,True,0.7815911769866943,"{
+  ""product_type"": ""DISP GLOVES"",
+  ""material"": ""NITRILE"",
+  ""size"": ""S"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""6 MIL"",
+  ""finish"": ""BLUE""
+}",,DISP GLOVES,NITRILE,S,NOT STATED,6 MIL,BLUE
+L3177580,TAPPIGN SCREW #10 X 1/2IN PAN HEAD PHILLIPS,True,0.8615219593048096,"{
+  ""product_type"": ""TAPPING SCREW"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""#10"",
+  ""length"": ""1/2IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,TAPPING SCREW,NOT STATED,#10,1/2IN,NOT STATED,NOT STATED
+L3200904,Fw M12 Din 125 Cs,True,0.6552596092224121,"{
+  ""product_type"": ""Fw"",
+  ""material"": ""Cs"",
+  ""size"": ""M12"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,Fw,Cs,M12,NOT STATED,NOT STATED,NOT STATED
+L3176499,"TAPPING SCREW, #10, X 1/2IN, PAN HEAD PHILLIPS, UNPLATED",True,0.8842425346374512,"{
+  ""product_type"": ""TAPPING SCREW"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""#10"",
+  ""length"": ""1/2IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,TAPPING SCREW,NOT STATED,#10,1/2IN,NOT STATED,UNPLATED
+L3204044,"ALLEN BOLT 5/8""-11 X 1IN 316 316 PLAIN",True,0.7208051681518555,"{
+  ""product_type"": ""ALLEN BOLT"",
+  ""material"": ""316"",
+  ""size"": ""5/8\""-11"",
+  ""length"": ""1IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLAIN""
+}",,ALLEN BOLT,316,"5/8""-11",1IN,NOT STATED,PLAIN
+L3198838,"ELBOW 90, 1/2 IN NPT, BRS, 3000 PSI",True,0.6420283317565918,"{
+  ""product_type"": ""ELBOW 90"",
+  ""material"": ""BRS"",
+  ""size"": ""1/2 IN NPT"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""3000 PSI"",
+  ""finish"": ""NOT STATED""
+}",,ELBOW 90,BRS,1/2 IN NPT,NOT STATED,3000 PSI,NOT STATED
+L3194004,"worm clamp, 21-38 mm, 304ss",True,0.8667440414428711,"{
+  ""product_type"": ""worm clamp"",
+  ""material"": ""304ss"",
+  ""size"": ""21-38 mm"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,worm clamp,304ss,21-38 mm,NOT STATED,NOT STATED,NOT STATED
+L3174272,gloves nitrile l 4 mil nitrile purple,True,0.6818106174468994,"{
+  ""product_type"": ""gloves"",
+  ""material"": ""nitrile"",
+  ""size"": ""l"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""4 mil""
+}",,gloves,nitrile,l,NOT STATED,NOT STATED,4 mil
+L3199329,"ALLEN BOLT, 1/2, 316, UNPLATED",True,2.395090341567993,"{
+  ""product_type"": ""ALLEN BOLT"",
+  ""material"": ""316"",
+  ""size"": ""1/2"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,ALLEN BOLT,316,1/2,NOT STATED,NOT STATED,UNPLATED
+L3198631,SMS #10 X 1/2 LG PAN HEAD PHILLIPS CS PLN,True,3.8076019287109375,"{
+  ""product_type"": ""SMS"",
+  ""material"": ""CS"",
+  ""size"": ""#10"",
+  ""length"": ""1/2"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLN""
+}",,SMS,CS,#10,1/2,NOT STATED,PLN
+L3175588,"JOBBER, 24/64 IN, HI SPEED STL",True,0.57769775390625,"{
+  ""product_type"": ""JOBBER"",
+  ""material"": ""HI SPEED STL"",
+  ""size"": ""24/64 IN"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,JOBBER,HI SPEED STL,24/64 IN,NOT STATED,NOT STATED,NOT STATED
+L3176293,serr flange bolt m14-2.0 black oxide 10.9,True,0.8141236305236816,"{
+  ""product_type"": ""serrated flange bolt"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""m14-2.0"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""10.9"",
+  ""finish"": ""black oxide""
+}",,serrated flange bolt,NOT STATED,m14-2.0,NOT STATED,10.9,black oxide
+L3179136,"SHT MTL SCR, #10, X.5"", PAN HEAD PHILLIPS, STL, UNPLATED",True,0.8986279964447021,"{
+  ""product_type"": ""SHT MTL SCR"",
+  ""material"": ""STL"",
+  ""size"": ""#10"",
+  ""length"": ""0.5\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,SHT MTL SCR,STL,#10,"0.5""",NOT STATED,UNPLATED
+L3197094,"CARR BOLT .5-13 3"" LG 18-8 SS",True,0.6495747566223145,"{
+  ""product_type"": ""CARR BOLT"",
+  ""material"": ""18-8 SS"",
+  ""size"": "".5-13"",
+  ""length"": ""3\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,CARR BOLT,18-8 SS,.5-13,"3""",NOT STATED,NOT STATED
+L3178038,O-RING -006 70A,True,0.6146564483642578,"{
+  ""product_type"": ""O-RING"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""-006"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""70A"",
+  ""finish"": ""NOT STATED""
+}",,O-RING,NOT STATED,-006,NOT STATED,70A,NOT STATED
+L3186725,"hex capscrew, gr8, pln, 1/4nc, x 1in",True,0.7363269329071045,"{
+  ""product_type"": ""hex capscrew"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1/4nc"",
+  ""length"": ""1in"",
+  ""grade"": ""gr8"",
+  ""finish"": ""pln""
+}",,hex capscrew,NOT STATED,1/4nc,1in,gr8,pln
+L3182267,"FLANGE BOLT, ALLOY, PLAIN, M16X2.0, X12MM, CL12.9",True,0.984933614730835,"{
+  ""product_type"": ""FLANGE BOLT"",
+  ""material"": ""ALLOY"",
+  ""size"": ""M16X2.0"",
+  ""length"": ""12MM"",
+  ""grade"": ""CL12.9"",
+  ""finish"": ""PLAIN""
+}",,FLANGE BOLT,ALLOY,M16X2.0,12MM,CL12.9,PLAIN
+L3193827,END MILL 8 MM SOLID CARB,True,0.7029774188995361,"{
+  ""product_type"": ""END MILL"",
+  ""material"": ""SOLID CARBIDE"",
+  ""size"": ""8 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,END MILL,SOLID CARBIDE,8 MM,NOT STATED,NOT STATED,NOT STATED
+L3193355,SAPDE TERM 12-10 AWG NYL,True,1.3647840023040771,"{
+  ""product_type"": ""TERM"",
+  ""material"": ""NYL"",
+  ""size"": ""12-10 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,TERM,NYL,12-10 AWG,NOT STATED,NOT STATED,NOT STATED
+L3194458,FLAPDISC 80 GRIT TYPE 29 ALUM OXIDE 115 MM,True,1.0224108695983887,"{
+  ""product_type"": ""FLAPDISC"",
+  ""material"": ""ALUM OXIDE"",
+  ""size"": ""115 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""80 GRIT"",
+  ""finish"": ""NOT STATED""
+}",,FLAPDISC,ALUM OXIDE,115 MM,NOT STATED,80 GRIT,NOT STATED
+L3194105,Jobbre Drill 32/64 In M42 Brt Pkt Of 1,True,1.1563475131988525,"{
+  ""product_type"": ""Jobbre Drill"",
+  ""material"": ""M42"",
+  ""size"": ""32/64 In"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Brt""
+}",,Jobbre Drill,M42,32/64 In,NOT STATED,NOT STATED,Brt
+L3208296,KINDLY SEND NITRILE GLOVES M BLUE 8 MIL,True,0.7333323955535889,"{
+  ""product_type"": ""NITRILE GLOVES"",
+  ""material"": ""NITRILE"",
+  ""size"": ""M"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""8 MIL"",
+  ""finish"": ""NOT STATED""
+}",,NITRILE GLOVES,NITRILE,M,NOT STATED,8 MIL,NOT STATED
+L3172106,HEX CAP SCR M5 X 50 YZ,True,0.6321918964385986,"{
+  ""product_type"": ""HEX CAP SCR"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M5"",
+  ""length"": ""50"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""YZ""
+}",,HEX CAP SCR,NOT STATED,M5,50,NOT STATED,YZ
+L3179833,HEAT SHRINK BUTT SPLICE 12-10 AWG,True,0.6940276622772217,"{
+  ""product_type"": ""HEAT SHRINK BUTT SPLICE"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""12-10 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,HEAT SHRINK BUTT SPLICE,NOT STATED,12-10 AWG,NOT STATED,NOT STATED,NOT STATED
+L3181864,"SHT MTL SCR, #10, X .5 LG, PAN HEDA PHILLIPS, CS, PLN",True,0.6657161712646484,"{
+  ""product_type"": ""SHEET METAL SCREW"",
+  ""material"": ""CARBON STEEL"",
+  ""size"": ""#10"",
+  ""length"": "".5"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLAIN""
+}",,SHEET METAL SCREW,CARBON STEEL,#10,.5,NOT STATED,PLAIN
+L3185970,CARRIAGE BLT Z/P 3/4 GRD 5 X 4,True,0.7299356460571289,"{
+  ""product_type"": ""CARRIAGE BLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""3/4"",
+  ""length"": ""4"",
+  ""grade"": ""GRD 5"",
+  ""finish"": ""Z/P""
+}",,CARRIAGE BLT,NOT STATED,3/4,4,GRD 5,Z/P
+L3204300,"Safety Glasses, Amber Lens, Anti-Scratch, Clear Frame, 12/Bx",True,0.6536993980407715,"{
+  ""product_type"": ""Safety Glasses"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Anti-Scratch""
+}",,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch
+L3196708,"HCS, 1/2NC, X 1, G8, ALLOY, BLACK OXIDE",True,0.7770111560821533,"{
+  ""product_type"": ""HCS"",
+  ""material"": ""ALLOY"",
+  ""size"": ""1/2NC"",
+  ""length"": ""1"",
+  ""grade"": ""G8"",
+  ""finish"": ""BLACK OXIDE""
+}",,HCS,ALLOY,1/2NC,1,G8,BLACK OXIDE
+L3177069,"Hex Flange Bolt, 5/16-18 x 5 in, Grade 2, Steel, Yellow Zinc, 100/Pk",True,0.7292525768280029,"{
+  ""product_type"": ""Hex Flange Bolt"",
+  ""material"": ""Steel"",
+  ""size"": ""5/16-18"",
+  ""length"": ""5 in"",
+  ""grade"": ""Grade 2"",
+  ""finish"": ""Yellow Zinc""
+}",,Hex Flange Bolt,Steel,5/16-18,5 in,Grade 2,Yellow Zinc
+L3198409,"TEE, 1-1/2 IN NPT, 3000 PSI, BRASS",True,0.6240823268890381,"{
+  ""product_type"": ""TEE"",
+  ""material"": ""BRASS"",
+  ""size"": ""1-1/2 IN NPT"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""3000 PSI"",
+  ""finish"": ""NOT STATED""
+}",,TEE,BRASS,1-1/2 IN NPT,NOT STATED,3000 PSI,NOT STATED
+L3191601,ATR M16X2.0 X 1000 MM 12.9 ALLOY STL PLN,True,0.6677072048187256,"{
+  ""product_type"": ""ATR"",
+  ""material"": ""ALLOY STL"",
+  ""size"": ""M16X2.0"",
+  ""length"": ""1000 MM"",
+  ""grade"": ""12.9"",
+  ""finish"": ""PLN""
+}",,ATR,ALLOY STL,M16X2.0,1000 MM,12.9,PLN
+L3177726,FLG BOLT STEEL BO X 60 MM M14 X 2.0,True,0.6431941986083984,"{
+  ""product_type"": ""FLG BOLT"",
+  ""material"": ""STEEL"",
+  ""size"": ""M14 X 2.0"",
+  ""length"": ""60 MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,FLG BOLT,STEEL,M14 X 2.0,60 MM,NOT STATED,NOT STATED
+L3191605,HEX CAP SCR X 25 MM ZY CL 10.9 M20,True,1.1437969207763672,"{
+  ""product_type"": ""HEX CAP SCR"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M20"",
+  ""length"": ""25 MM"",
+  ""grade"": ""CL 10.9"",
+  ""finish"": ""ZY""
+}",,HEX CAP SCR,NOT STATED,M20,25 MM,CL 10.9,ZY
+L3208075,JOBBER DRILL 10 MM SOLID CARB BO,True,0.6911330223083496,"{
+  ""product_type"": ""JOBBER DRILL"",
+  ""material"": ""SOLID CARBIDE"",
+  ""size"": ""10 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,JOBBER DRILL,SOLID CARBIDE,10 MM,NOT STATED,NOT STATED,NOT STATED
+L3206761,Enmill 3/4 In 4 Flute Hss Pls Confirm Stock,True,0.6607320308685303,"{
+  ""product_type"": ""End mill"",
+  ""material"": ""HSS"",
+  ""size"": ""3/4 In"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,End mill,HSS,3/4 In,NOT STATED,NOT STATED,NOT STATED
+L3197475,"Socket Head Cap Screw, 7/16-14 x 1/2 in, 316, Stainless 316, Plain, 100/Pk",True,0.6425807476043701,"{
+  ""product_type"": ""Socket Head Cap Screw"",
+  ""material"": ""Stainless 316"",
+  ""size"": ""7/16-14"",
+  ""length"": ""1/2 in"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Plain""
+}",,Socket Head Cap Screw,Stainless 316,7/16-14,1/2 in,NOT STATED,Plain
+L3170127,NYLOCK NUT CS HOT DIP GALV GR2 5/16 UNC,True,0.582472562789917,"{
+  ""product_type"": ""NYLOCK NUT"",
+  ""material"": ""CS"",
+  ""size"": ""5/16 UNC"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""GR2"",
+  ""finish"": ""HOT DIP GALV""
+}",,NYLOCK NUT,CS,5/16 UNC,NOT STATED,GR2,HOT DIP GALV
+L3196363,hex hd cap scerw 3/4-10unc x 5 grd 8 alloy z/p,True,0.6047749519348145,"{
+  ""product_type"": ""hex hd cap scerw"",
+  ""material"": ""alloy"",
+  ""size"": ""3/4-10unc"",
+  ""length"": ""5"",
+  ""grade"": ""grd 8"",
+  ""finish"": ""z/p""
+}",,hex hd cap scerw,alloy,3/4-10unc,5,grd 8,z/p
+L3206478,"CARRIAGE BOLT, 7/16""-14, 1.5"" LG, GRADE 2, BLK",True,0.6425652503967285,"{
+  ""product_type"": ""CARRIAGE BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""7/16\""-14"",
+  ""length"": ""1.5\"""",
+  ""grade"": ""GRADE 2"",
+  ""finish"": ""BLK""
+}",,CARRIAGE BOLT,NOT STATED,"7/16""-14","1.5""",GRADE 2,BLK
+L3172000,SAFETY GLASSES ANTI-FOG PC INDOOR/OUTDOOR,True,0.8637721538543701,"{
+  ""product_type"": ""SAFETY GLASSES"",
+  ""material"": ""PC"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""ANTI-FOG""
+}",,SAFETY GLASSES,PC,NOT STATED,NOT STATED,NOT STATED,ANTI-FOG
+L3185155,"carriage blt, gr 8, 3/4"" lg, blk, 5/16",True,0.7008719444274902,"{
+  ""product_type"": ""carriage bolt"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""5/16"",
+  ""length"": ""3/4\"""",
+  ""grade"": ""gr 8"",
+  ""finish"": ""blk""
+}",,carriage bolt,NOT STATED,5/16,"3/4""",gr 8,blk
+L3207488,"HEX CAP SCR, BLK OX, 3/8NC, GR 5, X2""",True,0.6647341251373291,"{
+  ""product_type"": ""HEX CAP SCR"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""3/8NC"",
+  ""length"": ""2\"""",
+  ""grade"": ""GR 5"",
+  ""finish"": ""BLK OX""
+}",,HEX CAP SCR,NOT STATED,3/8NC,"2""",GR 5,BLK OX
+L3207090,soc cap alloy blk ox m 24 cl12.9 80mm lg,True,0.919954776763916,"{
+  ""product_type"": ""socket cap screw"",
+  ""material"": ""alloy steel"",
+  ""size"": ""M24"",
+  ""length"": ""80mm"",
+  ""grade"": ""12.9"",
+  ""finish"": ""black oxide""
+}",,socket cap screw,alloy steel,M24,80mm,12.9,black oxide
+L3176219,JOBBER DRILL 3 MM HI SPEED STL BLK,True,0.9477207660675049,"{
+  ""product_type"": ""JOBBER DRILL"",
+  ""material"": ""HI SPEED STL"",
+  ""size"": ""3 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLK""
+}",,JOBBER DRILL,HI SPEED STL,3 MM,NOT STATED,NOT STATED,BLK
+L3182770,KINDLY SEND GLOVES NITRILE 2XL 6 MIL NITRILE,True,0.6744906902313232,"{
+  ""product_type"": ""GLOVES"",
+  ""material"": ""NITRILE"",
+  ""size"": ""2XL"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""6 MIL"",
+  ""finish"": ""NOT STATED""
+}",,GLOVES,NITRILE,2XL,NOT STATED,6 MIL,NOT STATED
+L3205945,"CARR BOLT GR 5 1/4 UNC 3/4"" LG",True,0.6906797885894775,"{
+  ""product_type"": ""CARR BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1/4 UNC"",
+  ""length"": ""3/4\"""",
+  ""grade"": ""GR 5"",
+  ""finish"": ""NOT STATED""
+}",,CARR BOLT,NOT STATED,1/4 UNC,"3/4""",GR 5,NOT STATED
+L3188242,"SAFETY SPECS, CLEAR, PC",True,0.6941850185394287,"{
+  ""product_type"": ""SAFETY SPECS"",
+  ""material"": ""PC"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""CLEAR""
+}",,SAFETY SPECS,PC,NOT STATED,NOT STATED,NOT STATED,CLEAR
+L3207601,"TAPPING SCREW, #8, UNPLATED, HEX WASHER HEAD PLS CONFIRM STOCK",True,0.6359157562255859,"{
+  ""product_type"": ""TAPPING SCREW"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""#8"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,TAPPING SCREW,NOT STATED,#8,NOT STATED,NOT STATED,UNPLATED
+L3207593,REQ: RING TERM 12-10 AWG NYLON RED,True,0.7476074695587158,"{
+  ""product_type"": ""RING TERM"",
+  ""material"": ""NYLON"",
+  ""size"": ""12-10 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""RED""
+}",,RING TERM,NYLON,12-10 AWG,NOT STATED,NOT STATED,RED
+L3191965,"Hex Flg Blt, Black Oxide, M16, Cs, 8.8, 70Mm Lg",True,0.653160810470581,"{
+  ""product_type"": ""Hex Flg Blt"",
+  ""material"": ""Cs"",
+  ""size"": ""M16"",
+  ""length"": ""70Mm"",
+  ""grade"": ""8.8"",
+  ""finish"": ""Black Oxide""
+}",,Hex Flg Blt,Cs,M16,70Mm,8.8,Black Oxide
+L3173626,SHT MTL SCR #10 X .5 LG PAN HEAD PHILLIPS UNPLATED,True,0.5941109657287598,"{
+  ""product_type"": ""SHT MTL SCR"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""#10"",
+  ""length"": "".5"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,SHT MTL SCR,NOT STATED,#10,.5,NOT STATED,UNPLATED
+L3175735,SERR FLANGE BOLT M12X1.75 X 60 8.8 ZP,True,0.7048542499542236,"{
+  ""product_type"": ""SERR FLANGE BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M12X1.75"",
+  ""length"": ""60"",
+  ""grade"": ""8.8"",
+  ""finish"": ""ZP""
+}",,SERR FLANGE BOLT,NOT STATED,M12X1.75,60,8.8,ZP
+L3169227,JIC ADAPTER -6 JIC X 1/4 NPT JIC 37 316SS UNPLATED,True,1.0021507740020752,"{
+  ""product_type"": ""JIC ADAPTER"",
+  ""material"": ""316SS"",
+  ""size"": ""-6 JIC X 1/4 NPT"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,JIC ADAPTER,316SS,-6 JIC X 1/4 NPT,NOT STATED,NOT STATED,UNPLATED
+L3182528,"TIE WRAP, NYLON, 4"", NATURAL",True,0.6665198802947998,"{
+  ""product_type"": ""TIE WRAP"",
+  ""material"": ""NYLON"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""4\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NATURAL""
+}",,TIE WRAP,NYLON,NOT STATED,"4""",NOT STATED,NATURAL
+L3204558,"NITRILE GLOVES, XL, 4 MIL, NITRILE, PURPLE",True,0.6732838153839111,"{
+  ""product_type"": ""NITRILE GLOVES"",
+  ""material"": ""NITRILE"",
+  ""size"": ""XL"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""4 MIL"",
+  ""finish"": ""NOT STATED""
+}",,NITRILE GLOVES,NITRILE,XL,NOT STATED,4 MIL,NOT STATED
+L3198061,DRILL BIT 10/64 IN HI SPEED STL BLK OX,True,0.5481140613555908,"{
+  ""product_type"": ""DRILL BIT"",
+  ""material"": ""HI SPEED STL"",
+  ""size"": ""10/64 IN"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLK OX""
+}",,DRILL BIT,HI SPEED STL,10/64 IN,NOT STATED,NOT STATED,BLK OX
+L3186675,"drill, 14/64"", co, blk ox",True,0.7894890308380127,"{
+  ""product_type"": ""drill"",
+  ""material"": ""co"",
+  ""size"": ""14/64\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""blk ox""
+}",,drill,co,"14/64""",NOT STATED,NOT STATED,blk ox
+L3180682,"hx cap screw, gr5, 1/2-13, x4"", zp",True,49.657567501068115,"{
+  ""product_type"": ""hx cap screw"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1/2-13"",
+  ""length"": ""4\"""",
+  ""grade"": ""gr5"",
+  ""finish"": ""zp""
+}",,hx cap screw,NOT STATED,1/2-13,"4""",gr5,zp
+L3205580,"HEX HD CAP SCREW, 3/4-10, X 6IN, STEEL",True,0.9910385608673096,"{
+  ""product_type"": ""HEX HD CAP SCREW"",
+  ""material"": ""STEEL"",
+  ""size"": ""3/4-10"",
+  ""length"": ""6IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,HEX HD CAP SCREW,STEEL,3/4-10,6IN,NOT STATED,NOT STATED
+L3169078,"CARR BOLT, 1-8, X 5 LG, G5",True,0.9504740238189697,"{
+  ""product_type"": ""CARR BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1-8"",
+  ""length"": ""5"",
+  ""grade"": ""G5"",
+  ""finish"": ""NOT STATED""
+}",,CARR BOLT,NOT STATED,1-8,5,G5,NOT STATED
+L3175402,"Socket Head Cap Screw, 5/8-11 x 3 in, Grade 8, Alloy Steel, Black Oxide, 50/Pk",True,2.1051559448242188,"{
+  ""product_type"": ""Socket Head Cap Screw"",
+  ""material"": ""Alloy Steel"",
+  ""size"": ""5/8-11"",
+  ""length"": ""3 in"",
+  ""grade"": ""Grade 8"",
+  ""finish"": ""Black Oxide""
+}",,Socket Head Cap Screw,Alloy Steel,5/8-11,3 in,Grade 8,Black Oxide
+L3178087,GRND WHL 125 MM 3MM LG AO TYPE 27 BOX 25,True,0.8433208465576172,"{
+  ""product_type"": ""GRND WHL"",
+  ""material"": ""AO"",
+  ""size"": ""125 MM"",
+  ""length"": ""3MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""TYPE 27""
+}",,GRND WHL,AO,125 MM,3MM,NOT STATED,TYPE 27
+L3168947,"HEX BOLT, M16, ZY, X 25 MM, STL",True,0.9573206901550293,"{
+  ""product_type"": ""HEX BOLT"",
+  ""material"": ""STL"",
+  ""size"": ""M16"",
+  ""length"": ""25 MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""ZY""
+}",,HEX BOLT,STL,M16,25 MM,NOT STATED,ZY
+L3173042,"Hex Flange Bolt, 1/2-13 x 3-1/2 in, Grade 5, Steel, Plain, 50/Pk",True,0.7972524166107178,"{
+  ""product_type"": ""Hex Flange Bolt"",
+  ""material"": ""Steel"",
+  ""size"": ""1/2-13"",
+  ""length"": ""3-1/2 in"",
+  ""grade"": ""Grade 5"",
+  ""finish"": ""Plain""
+}",,Hex Flange Bolt,Steel,1/2-13,3-1/2 in,Grade 5,Plain
+L3205868,"URGENT - COACH BOLT, 1/2, 3"" LG, 18-8, 18-8, PLN",True,0.8907778263092041,"{
+  ""product_type"": ""COACH BOLT"",
+  ""material"": ""18-8"",
+  ""size"": ""1/2"",
+  ""length"": ""3\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLN""
+}",,COACH BOLT,18-8,1/2,"3""",NOT STATED,PLN
+L3185847,"DRILL BIT CARB 14/64"" BLACK OXIDE",True,0.9419782161712646,"{
+  ""product_type"": ""DRILL BIT"",
+  ""material"": ""CARB"",
+  ""size"": ""14/64\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLACK OXIDE""
+}",,DRILL BIT,CARB,"14/64""",NOT STATED,NOT STATED,BLACK OXIDE
+L3185128,"O RING, -031, 70A, EPDM",True,0.611079216003418,"{
+  ""product_type"": ""O RING"",
+  ""material"": ""EPDM"",
+  ""size"": ""-031"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""70A"",
+  ""finish"": ""NOT STATED""
+}",,O RING,EPDM,-031,NOT STATED,70A,NOT STATED
+L3204335,"RING TERM, 12-10 AWG, NYLON, YELLOW",True,0.7360167503356934,"{
+  ""product_type"": ""RING TERM"",
+  ""material"": ""NYLON"",
+  ""size"": ""12-10 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""YELLOW""
+}",,RING TERM,NYLON,12-10 AWG,NOT STATED,NOT STATED,YELLOW
+L3189910,"ALLEN BOLT 316 X 1IN 5/8""-11 PLN S/S 316",True,0.5756990909576416,"{
+  ""product_type"": ""ALLEN BOLT"",
+  ""material"": ""S/S 316"",
+  ""size"": ""5/8\""-11"",
+  ""length"": ""1IN"",
+  ""grade"": ""316"",
+  ""finish"": ""PLN""
+}",,ALLEN BOLT,S/S 316,"5/8""-11",1IN,316,PLN
+L3197314,HEX CAPSCREW M5-0.8 X 80 CL12.9 ALLOY BO BOX 100,True,0.6572103500366211,"{
+  ""product_type"": ""HEX CAPSCREW"",
+  ""material"": ""ALLOY"",
+  ""size"": ""M5-0.8"",
+  ""length"": ""80"",
+  ""grade"": ""CL12.9"",
+  ""finish"": ""NOT STATED""
+}",,HEX CAPSCREW,ALLOY,M5-0.8,80,CL12.9,NOT STATED
+L3194295,"KINDLY SEND HEX NIP, 3000 PSI, 3/4"" NPT, BOX 1, BRASS",True,0.8718476295471191,"{
+  ""product_type"": ""HEX NIP"",
+  ""material"": ""BRASS"",
+  ""size"": ""3/4\"" NPT"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""3000 PSI"",
+  ""finish"": ""NOT STATED""
+}",,HEX NIP,BRASS,"3/4"" NPT",NOT STATED,3000 PSI,NOT STATED
+L3189998,"Soc Hd Cap Scr, M20-2.5, X60Mm, A2, Stnls, Plain",True,0.7687356472015381,"{
+  ""product_type"": ""Soc Hd Cap Scr"",
+  ""material"": ""A2 Stnls"",
+  ""size"": ""M20-2.5"",
+  ""length"": ""60Mm"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Plain""
+}",,Soc Hd Cap Scr,A2 Stnls,M20-2.5,60Mm,NOT STATED,Plain
+L3171665,"HX CAP SCREW, M16, X 25, 10.9, YELLOW ZINC",True,0.6021685600280762,"{
+  ""product_type"": ""HX CAP SCREW"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M16"",
+  ""length"": ""25"",
+  ""grade"": ""10.9"",
+  ""finish"": ""YELLOW ZINC""
+}",,HX CAP SCREW,NOT STATED,M16,25,10.9,YELLOW ZINC
+L3175864,"HN, 5/8""-11, STL, GR2",True,1.074587345123291,"{
+  ""product_type"": ""HN"",
+  ""material"": ""STL"",
+  ""size"": ""5/8\""-11"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""GR2"",
+  ""finish"": ""NOT STATED""
+}",,HN,STL,"5/8""-11",NOT STATED,GR2,NOT STATED
+L3196427,"jobber, 4 mm, m42, bright",True,0.608313798904419,"{
+  ""product_type"": ""jobber"",
+  ""material"": ""m42"",
+  ""size"": ""4 mm"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""bright""
+}",,jobber,m42,4 mm,NOT STATED,NOT STATED,bright
+L3205201,"REQ: FLG BOLT, M6 X 1.0, X 50, CL12.9, ALLOY, BO",True,0.8537459373474121,"{
+  ""product_type"": ""FLG BOLT"",
+  ""material"": ""ALLOY"",
+  ""size"": ""M6 X 1.0"",
+  ""length"": ""50"",
+  ""grade"": ""CL12.9"",
+  ""finish"": ""BO""
+}",,FLG BOLT,ALLOY,M6 X 1.0,50,CL12.9,BO
+L3175619,FLAP WHEEL 40 GRIT 125 MM TYPE 29 ALUM OXIDE,True,0.7931222915649414,"{
+  ""product_type"": ""FLAP WHEEL"",
+  ""material"": ""ALUM OXIDE"",
+  ""size"": ""125 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""40 GRIT"",
+  ""finish"": ""NOT STATED""
+}",,FLAP WHEEL,ALUM OXIDE,125 MM,NOT STATED,40 GRIT,NOT STATED
+L3180205,"WOOD SCR, PAN HEAD PHILLIPS, STL, #10, X 2-1/2IN - FOR MAINT DEPT",True,0.8651237487792969,"{
+  ""product_type"": ""WOOD SCR"",
+  ""material"": ""STL"",
+  ""size"": ""#10"",
+  ""length"": ""2-1/2IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,WOOD SCR,STL,#10,2-1/2IN,NOT STATED,NOT STATED
+L3193270,"CBL TIE, 4 IN, 120 LB, NYLON, NATURAL",True,0.5915641784667969,"{
+  ""product_type"": ""CBL TIE"",
+  ""material"": ""NYLON"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""4 IN"",
+  ""grade"": ""120 LB"",
+  ""finish"": ""NATURAL""
+}",,CBL TIE,NYLON,NOT STATED,4 IN,120 LB,NATURAL
+L3194616,"GLOVES NITRILE, M, 8 MIL, NITRILE, BLUE, PKT OF 100",True,0.6824982166290283,"{
+  ""product_type"": ""GLOVES"",
+  ""material"": ""NITRILE"",
+  ""size"": ""M"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""8 MIL"",
+  ""finish"": ""BLUE""
+}",,GLOVES,NITRILE,M,NOT STATED,8 MIL,BLUE
+L3167883,"SPECS SAFETY, ANTI-SCRATCH, PC",True,0.5768184661865234,"{
+  ""product_type"": ""SAFETY"",
+  ""material"": ""PC"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""ANTI-SCRATCH""
+}",,SAFETY,PC,NOT STATED,NOT STATED,NOT STATED,ANTI-SCRATCH
+L3189173,FIN HEX NUT #10-24UNC G2 STL BO,True,0.8561887741088867,"{
+  ""product_type"": ""FIN HEX NUT"",
+  ""material"": ""STL"",
+  ""size"": ""#10-24UNC"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""G2"",
+  ""finish"": ""BO""
+}",,FIN HEX NUT,STL,#10-24UNC,NOT STATED,G2,BO
+L3175908,"end mill carb 3/8"" 4 flute",True,0.5584485530853271,"{
+  ""product_type"": ""end mill"",
+  ""material"": ""carb"",
+  ""size"": ""3/8\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,end mill,carb,"3/8""",NOT STATED,NOT STATED,NOT STATED
+L3186891,zip tie 300 mm 120 lb nyl natural,True,1.0996818542480469,"{
+  ""product_type"": ""zip tie"",
+  ""material"": ""nyl"",
+  ""size"": ""120 lb"",
+  ""length"": ""300 mm"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""natural""
+}",,zip tie,nyl,120 lb,300 mm,NOT STATED,natural
+L3199308,Hyd Elbow 90 Zp -8 Jic X 1 Npt Jic 37 - For Maint Dept,True,0.9973118305206299,"{
+  ""product_type"": ""Hyd Elbow 90"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""-8 Jic X 1 Npt"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""Jic 37"",
+  ""finish"": ""Zp""
+}",,Hyd Elbow 90,NOT STATED,-8 Jic X 1 Npt,NOT STATED,Jic 37,Zp
+L3195540,"hx cap screw, 1/4-20unc, grd 8, x 1, pln",True,0.8494744300842285,"{
+  ""product_type"": ""hx cap screw"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1/4-20unc"",
+  ""length"": ""1"",
+  ""grade"": ""grd 8"",
+  ""finish"": ""pln""
+}",,hx cap screw,NOT STATED,1/4-20unc,1,grd 8,pln
+L3185143,JIC ADATPER -6 JIC X 1/4 NPT JIC 37 CS Z/P BOX 1,True,6.514861822128296,"{
+  ""product_type"": ""JIC ADAPTER"",
+  ""material"": ""CS"",
+  ""size"": ""-6 JIC X 1/4 NPT"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Z/P""
+}",,JIC ADAPTER,CS,-6 JIC X 1/4 NPT,NOT STATED,NOT STATED,Z/P
+L3192889,TWIST DRILL 4/64 IN HI SPEED STL BLK OX,True,0.7984058856964111,"{
+  ""product_type"": ""TWIST DRILL"",
+  ""material"": ""HI SPEED STL"",
+  ""size"": ""4/64 IN"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLK OX""
+}",,TWIST DRILL,HI SPEED STL,4/64 IN,NOT STATED,NOT STATED,BLK OX
+L3202523,flap wheel 115 mm type 29 - for maint dept,True,0.9945354461669922,"{
+  ""product_type"": ""flap wheel"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""115 mm"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,flap wheel,NOT STATED,115 mm,NOT STATED,NOT STATED,NOT STATED
+L3167779,"SOCKET CAP SCREW 5/8""-11 X 1IN 316 316SS PLN - FOR MAINT DEPT",True,0.6503937244415283,"{
+  ""product_type"": ""SOCKET CAP SCREW"",
+  ""material"": ""316SS"",
+  ""size"": ""5/8\""-11"",
+  ""length"": ""1IN"",
+  ""grade"": ""316"",
+  ""finish"": ""PLN""
+}",,SOCKET CAP SCREW,316SS,"5/8""-11",1IN,316,PLN
+L3198993,"Grinding Wheel 4-1/2"" X 3 Mm Za Type 27 As Per Sample",True,0.653759241104126,"{
+  ""product_type"": ""Grinding Wheel"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""4-1/2\"""",
+  ""length"": ""3 Mm"",
+  ""grade"": ""Za"",
+  ""finish"": ""NOT STATED""
+}",,Grinding Wheel,NOT STATED,"4-1/2""",3 Mm,Za,NOT STATED
+L3178314,"Pls Supply Allthread, M 8, X1000Mm, Cl 8.8, Steel, Galv",True,0.6673219203948975,"{
+  ""product_type"": ""Allthread"",
+  ""material"": ""Steel"",
+  ""size"": ""M 8"",
+  ""length"": ""1000Mm"",
+  ""grade"": ""Cl 8.8"",
+  ""finish"": ""Galv""
+}",,Allthread,Steel,M 8,1000Mm,Cl 8.8,Galv
+L3201610,SAFETY GLASSES CLEAR PC ANTI-FOG,True,0.6757874488830566,"{
+  ""product_type"": ""SAFETY GLASSES"",
+  ""material"": ""PC"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""CLEAR ANTI-FOG""
+}",,SAFETY GLASSES,PC,NOT STATED,NOT STATED,NOT STATED,CLEAR ANTI-FOG
+L3204842,"HEX BOLT PLN #10 1/2"" LG",True,0.6343994140625,"{
+  ""product_type"": ""HEX BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""#10"",
+  ""length"": ""1/2\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLN""
+}",,HEX BOLT,NOT STATED,#10,"1/2""",NOT STATED,PLN
+L3193535,"HEX FLG BLT, 7/16, GR 5, UNPLATED, STEEL",True,0.6809248924255371,"{
+  ""product_type"": ""HEX FLG BLT"",
+  ""material"": ""STEEL"",
+  ""size"": ""7/16"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""GR 5"",
+  ""finish"": ""UNPLATED""
+}",,HEX FLG BLT,STEEL,7/16,NOT STATED,GR 5,UNPLATED
+L3169412,disp gloves m 6 mil nitrile blue,True,0.6350247859954834,"{
+  ""product_type"": ""disp gloves"",
+  ""material"": ""nitrile"",
+  ""size"": ""m"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""6 mil"",
+  ""finish"": ""blue""
+}",,disp gloves,nitrile,m,NOT STATED,6 mil,blue
+L3207128,"DEPRESSED CTR WHEEL, 125 MM, X3MM, TYPE 27",True,1.6500046253204346,"{
+  ""product_type"": ""DEPRESSED CTR WHEEL"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""125 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,DEPRESSED CTR WHEEL,NOT STATED,125 MM,NOT STATED,NOT STATED,NOT STATED
+L3204313,"COACH BOLT, 5/16NC, X 6IN, STNLS",True,0.9061317443847656,"{
+  ""product_type"": ""COACH BOLT"",
+  ""material"": ""STNLS"",
+  ""size"": ""5/16NC"",
+  ""length"": ""6IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,COACH BOLT,STNLS,5/16NC,6IN,NOT STATED,NOT STATED
+L3180726,"cbl tie, 300 mm, nylon, natural, pkt of 100",True,0.9102668762207031,"{
+  ""product_type"": ""cbl tie"",
+  ""material"": ""nylon"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""300 mm"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""natural""
+}",,cbl tie,nylon,NOT STATED,300 mm,NOT STATED,natural
+L3186130,FLAP DISC 115 MM 60 GRIT TYPE 29,True,0.6086955070495605,"{
+  ""product_type"": ""FLAP DISC"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""115 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""60 GRIT"",
+  ""finish"": ""NOT STATED""
+}",,FLAP DISC,NOT STATED,115 MM,NOT STATED,60 GRIT,NOT STATED
+L3183567,"hex cap scr, m12-1.75, x 12, 12.9, alloy stl, bo",True,0.9084639549255371,"{
+  ""product_type"": ""hex cap scr"",
+  ""material"": ""alloy stl"",
+  ""size"": ""m12-1.75"",
+  ""length"": ""12"",
+  ""grade"": ""12.9"",
+  ""finish"": ""bo""
+}",,hex cap scr,alloy stl,m12-1.75,12,12.9,bo
+L3189369,"90 ELBOW, 1-1/4 IN NPT, 150 PSI, BRASS",True,0.5631566047668457,"{
+  ""product_type"": ""90 ELBOW"",
+  ""material"": ""BRASS"",
+  ""size"": ""1-1/4 IN"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,90 ELBOW,BRASS,1-1/4 IN,NOT STATED,NOT STATED,NOT STATED
+L3176269,RING TERM 16-14 AWG NYLON BLUE,True,0.8198423385620117,"{
+  ""product_type"": ""RING TERM"",
+  ""material"": ""NYLON"",
+  ""size"": ""16-14 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLUE""
+}",,RING TERM,NYLON,16-14 AWG,NOT STATED,NOT STATED,BLUE
+L3169572,"ORING, -031, EPDM, 70A, PKT OF 100",True,1.0049474239349365,"{
+  ""product_type"": ""ORING"",
+  ""material"": ""EPDM"",
+  ""size"": ""-031"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""70A"",
+  ""finish"": ""NOT STATED""
+}",,ORING,EPDM,-031,NOT STATED,70A,NOT STATED
+L3207448,"kindly send flapdisc, type 29, alum oxide, 115 mm",True,1.3110229969024658,"{
+  ""product_type"": ""flapdisc"",
+  ""material"": ""alum oxide"",
+  ""size"": ""115 mm"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,flapdisc,alum oxide,115 mm,NOT STATED,NOT STATED,NOT STATED
+L3192641,"urgent - coach olt pln 1-3/4"" lg 7/16nc 18-8 stnls pls confirm stock",True,0.6573617458343506,"{
+  ""product_type"": ""coach bolt"",
+  ""material"": ""18-8 stainless steel"",
+  ""size"": ""7/16nc"",
+  ""length"": ""1-3/4\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""plain""
+}",,coach bolt,18-8 stainless steel,7/16nc,"1-3/4""",NOT STATED,plain
+L3193077,"NE LOCK NUT ALLOY 1/4""-20 BLK OX GR 8 SAME AS LAST ORDER",True,0.7366230487823486,"{
+  ""product_type"": ""NE LOCK NUT"",
+  ""material"": ""ALLOY"",
+  ""size"": ""1/4\""-20"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""GR 8"",
+  ""finish"": ""BLK OX""
+}",,NE LOCK NUT,ALLOY,"1/4""-20",NOT STATED,GR 8,BLK OX
+L3174944,JOBBER TIN COATED HI SPEED STL 12 MM,True,0.6528573036193848,"{
+  ""product_type"": ""JOBBER"",
+  ""material"": ""HI SPEED STL"",
+  ""size"": ""12 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""TIN COATED""
+}",,JOBBER,HI SPEED STL,12 MM,NOT STATED,NOT STATED,TIN COATED
+L3189318,"SERR FLANGE BOLT, BLACK OXIDE, X 100 MM, M14X2.0, CL 10.9, STL",True,0.6050255298614502,"{
+  ""product_type"": ""SERR FLANGE BOLT"",
+  ""material"": ""STL"",
+  ""size"": ""M14X2.0"",
+  ""length"": ""100 MM"",
+  ""grade"": ""CL 10.9"",
+  ""finish"": ""BLACK OXIDE""
+}",,SERR FLANGE BOLT,STL,M14X2.0,100 MM,CL 10.9,BLACK OXIDE
+L3185723,"FLAPDISC 120 GRIT TYPE 29 4-1/2"" ALUM OXIDE",True,0.6949803829193115,"{
+  ""product_type"": ""FLAPDISC"",
+  ""material"": ""ALUM OXIDE"",
+  ""size"": ""4-1/2\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""120 GRIT"",
+  ""finish"": ""NOT STATED""
+}",,FLAPDISC,ALUM OXIDE,"4-1/2""",NOT STATED,120 GRIT,NOT STATED
+L3200468,"EM, 2 FLUTE, CARBIDE, 1/2 IN, UNCOATED (LINE 3)",True,0.8499002456665039,"{
+  ""product_type"": ""EM"",
+  ""material"": ""CARBIDE"",
+  ""size"": ""1/2 IN"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNCOATED""
+}",,EM,CARBIDE,1/2 IN,NOT STATED,NOT STATED,UNCOATED
+L3202279,nitrile gloves 6 mil nitrile black l - for maint dept,True,0.7589781284332275,"{
+  ""product_type"": ""nitrile gloves"",
+  ""material"": ""nitrile"",
+  ""size"": ""l"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""6 mil"",
+  ""finish"": ""NOT STATED""
+}",,nitrile gloves,nitrile,l,NOT STATED,6 mil,NOT STATED
+L3205709,"FLAP WHEEL, TYPE 29, AO, 115 MM",True,0.8858685493469238,"{
+  ""product_type"": ""FLAP WHEEL"",
+  ""material"": ""AO"",
+  ""size"": ""115 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,FLAP WHEEL,AO,115 MM,NOT STATED,NOT STATED,NOT STATED
+L3209013,SOCKET CAP CSREW X 1IN 5/8-11UNC S/S 316 PLAIN 316,True,0.8141226768493652,"{
+  ""product_type"": ""SOCKET CAP SCREW"",
+  ""material"": ""S/S 316"",
+  ""size"": ""5/8-11UNC"",
+  ""length"": ""1IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLAIN""
+}",,SOCKET CAP SCREW,S/S 316,5/8-11UNC,1IN,NOT STATED,PLAIN
+L3206313,"NITRILE GLOVES, XL, 4 MIL, NITRILE, BUE",True,0.6753971576690674,"{
+  ""product_type"": ""NITRILE GLOVES"",
+  ""material"": ""NITRILE"",
+  ""size"": ""XL"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""4 MIL"",
+  ""finish"": ""BUE""
+}",,NITRILE GLOVES,NITRILE,XL,NOT STATED,4 MIL,BUE
+L3203646,"HHCS, A2, M5-0.8, X 12, S/S",True,0.6542613506317139,"{
+  ""product_type"": ""HHCS"",
+  ""material"": ""S/S"",
+  ""size"": ""M5-0.8"",
+  ""length"": ""12"",
+  ""grade"": ""A2"",
+  ""finish"": ""NOT STATED""
+}",,HHCS,S/S,M5-0.8,12,A2,NOT STATED
+L3175295,"SQ END MILL CARB 3/8"" BOX 1 4 FLUTE ALTIN",True,0.5471467971801758,"{
+  ""product_type"": ""SQ END MILL"",
+  ""material"": ""CARB"",
+  ""size"": ""3/8\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""4 FLUTE"",
+  ""finish"": ""ALTIN""
+}",,SQ END MILL,CARB,"3/8""",NOT STATED,4 FLUTE,ALTIN
+L3202299,atr m10-1.5 x 2000 mm 12.9 alloy,True,0.8279657363891602,"{
+  ""product_type"": ""atr"",
+  ""material"": ""alloy"",
+  ""size"": ""M10-1.5"",
+  ""length"": ""2000 mm"",
+  ""grade"": ""12.9"",
+  ""finish"": ""NOT STATED""
+}",,atr,alloy,M10-1.5,2000 mm,12.9,NOT STATED
+L3186658,HYD ELBOW 90 -8 JIC X 1 NPT JIC 37 Z/P,True,2.0941967964172363,"{
+  ""product_type"": ""HYD ELBOW 90"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""-8 JIC X 1 NPT"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Z/P""
+}",,HYD ELBOW 90,NOT STATED,-8 JIC X 1 NPT,NOT STATED,NOT STATED,Z/P
+L3174087,REQ: HEX CAP SCR M 14 X 20 MM,True,1.0814175605773926,"{
+  ""product_type"": ""HEX CAP SCR"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""M 14"",
+  ""length"": ""20 MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,HEX CAP SCR,NOT STATED,M 14,20 MM,NOT STATED,NOT STATED
+L3188157,SPECS SAFETY PC AMBER,True,0.8423352241516113,"{
+  ""product_type"": ""SAFETY PC"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""AMBER""
+}",,SAFETY PC,NOT STATED,NOT STATED,NOT STATED,NOT STATED,AMBER
+L3199594,"FLANGE BOLT 1/4""-20 X1.75"" GR2 ZY AS PER SAMPLE",True,0.6690526008605957,"{
+  ""product_type"": ""FLANGE BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""1/4\""-20"",
+  ""length"": ""1.75\"""",
+  ""grade"": ""GR2"",
+  ""finish"": ""ZY""
+}",,FLANGE BOLT,NOT STATED,"1/4""-20","1.75""",GR2,ZY
+L3191121,carriage blt ss .5-13 x 3 lg,True,0.6364989280700684,"{
+  ""product_type"": ""carriage bolt"",
+  ""material"": ""stainless steel"",
+  ""size"": "".5-13"",
+  ""length"": ""3"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,carriage bolt,stainless steel,.5-13,3,NOT STATED,NOT STATED
+L3188162,"NITRILE GLV, BLUE, L, 100/PK, 6 MIL",True,0.6983218193054199,"{
+  ""product_type"": ""NITRILE GLV"",
+  ""material"": ""NITRILE"",
+  ""size"": ""L"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""6 MIL"",
+  ""finish"": ""NOT STATED""
+}",,NITRILE GLV,NITRILE,L,NOT STATED,6 MIL,NOT STATED
+L3173362,"SOC HD CAP SCR, PLN, M10-1.5, SS, A2, X70MM",True,0.701026439666748,"{
+  ""product_type"": ""SOC HD CAP SCR"",
+  ""material"": ""SS"",
+  ""size"": ""M10-1.5"",
+  ""length"": ""70MM"",
+  ""grade"": ""A2"",
+  ""finish"": ""PLN""
+}",,SOC HD CAP SCR,SS,M10-1.5,70MM,A2,PLN
+L3177310,"HX CAP SCREW, M12 X 1.75, X100MM, CL 8.8, STEEL, YEL ZN",True,0.5971271991729736,"{
+  ""product_type"": ""HX CAP SCREW"",
+  ""material"": ""STEEL"",
+  ""size"": ""M12 X 1.75"",
+  ""length"": ""100MM"",
+  ""grade"": ""CL 8.8"",
+  ""finish"": ""YEL ZN""
+}",,HX CAP SCREW,STEEL,M12 X 1.75,100MM,CL 8.8,YEL ZN
+L3197878,"hx cap screw, 100mm lg, m10 x 1.5, plain, a2",True,0.7024297714233398,"{
+  ""product_type"": ""hx cap screw"",
+  ""material"": ""a2"",
+  ""size"": ""m10 x 1.5"",
+  ""length"": ""100mm"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""plain""
+}",,hx cap screw,a2,m10 x 1.5,100mm,NOT STATED,plain
+L3198934,"HEX HD CAP SCREW, M16-2.0, YEL ZN, X25MM, CS, CL 10.9",True,1.0545055866241455,"{
+  ""product_type"": ""HEX HD CAP SCREW"",
+  ""material"": ""CS"",
+  ""size"": ""M16-2.0"",
+  ""length"": ""25MM"",
+  ""grade"": ""CL 10.9"",
+  ""finish"": ""YEL ZN""
+}",,HEX HD CAP SCREW,CS,M16-2.0,25MM,CL 10.9,YEL ZN
+L3181702,"flg bolt 5/8nc 2"" lg g2 plain",True,1.5342915058135986,"{
+  ""product_type"": ""flg bolt"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""5/8nc"",
+  ""length"": ""2\"""",
+  ""grade"": ""g2"",
+  ""finish"": ""plain""
+}",,flg bolt,NOT STATED,5/8nc,"2""",g2,plain
+L3180772,"PLS SUPPLY FLAPDISC 7"" 80 GRIT ALUM OXIDE TYPE 29",True,0.9175984859466553,"{
+  ""product_type"": ""FLAPDISC"",
+  ""material"": ""ALUM OXIDE"",
+  ""size"": ""7\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""80 GRIT"",
+  ""finish"": ""NOT STATED""
+}",,FLAPDISC,ALUM OXIDE,"7""",NOT STATED,80 GRIT,NOT STATED
+L3190776,"CABLE TIE 6"" NYL BLACK",True,0.7422828674316406,"{
+  ""product_type"": ""CABLE TIE"",
+  ""material"": ""NYL"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""6\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""BLACK""
+}",,CABLE TIE,NYL,NOT STATED,"6""",NOT STATED,BLACK
+L3176567,"Heat Shrink Butt Splice, 12-10 AWG, Yellow, Nylon Insulated, 100/Pk",True,0.6558046340942383,"{
+  ""product_type"": ""Heat Shrink Butt Splice"",
+  ""material"": ""Nylon"",
+  ""size"": ""12-10 AWG"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,Heat Shrink Butt Splice,Nylon,12-10 AWG,NOT STATED,NOT STATED,NOT STATED
+L3194385,"SHEET METAL SCREW #14 2.5"" LG FLAT HEAD PHILLIPS SS",True,0.6329209804534912,"{
+  ""product_type"": ""SHEET METAL SCREW"",
+  ""material"": ""SS"",
+  ""size"": ""#14"",
+  ""length"": ""2.5\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,SHEET METAL SCREW,SS,#14,"2.5""",NOT STATED,NOT STATED
+L3180134,HCS X 50 ALLOY CL12.9 M8 X 1.25,True,0.5788931846618652,"{
+  ""product_type"": ""HCS"",
+  ""material"": ""ALLOY"",
+  ""size"": ""M8 X 1.25"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""CL12.9"",
+  ""finish"": ""NOT STATED""
+}",,HCS,ALLOY,M8 X 1.25,NOT STATED,CL12.9,NOT STATED
+L3197653,"SOC CAP X1"" 5/8-11 BOX 100 316 SS316 UNPLATED",True,0.6758475303649902,"{
+  ""product_type"": ""SOC CAP"",
+  ""material"": ""316 SS316"",
+  ""size"": ""5/8-11"",
+  ""length"": ""1\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""UNPLATED""
+}",,SOC CAP,316 SS316,5/8-11,"1""",NOT STATED,UNPLATED
+L3207698,CBL TIE 300 MM 120 LB NYL NAUTRAL,True,0.6491100788116455,"{
+  ""product_type"": ""CBL TIE"",
+  ""material"": ""NYL"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""300 MM"",
+  ""grade"": ""120 LB"",
+  ""finish"": ""NAUTRAL""
+}",,CBL TIE,NYL,NOT STATED,300 MM,120 LB,NAUTRAL
+L3198095,"THREADED ROD, 1NC, X 72IN, 316, S/S 316, PLN, 1/PK",True,0.6877036094665527,"{
+  ""product_type"": ""THREADED ROD"",
+  ""material"": ""316 S/S"",
+  ""size"": ""1NC"",
+  ""length"": ""72IN"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""PLN""
+}",,THREADED ROD,316 S/S,1NC,72IN,NOT STATED,PLN
+L3201707,O RING -036 90A NBR BOX 100 - FOR MAINT DEPT,True,0.5857691764831543,"{
+  ""product_type"": ""O RING"",
+  ""material"": ""NBR"",
+  ""size"": ""-036"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""90A"",
+  ""finish"": ""NOT STATED""
+}",,O RING,NBR,-036,NOT STATED,90A,NOT STATED
+L3199975,"self drill scr 2-1/2"" lg flat head phillips #12 blk phos stl",True,1.004220724105835,"{
+  ""product_type"": ""self drill screw"",
+  ""material"": ""steel"",
+  ""size"": ""#12"",
+  ""length"": ""2-1/2\"""",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""black phosphate""
+}",,self drill screw,steel,#12,"2-1/2""",NOT STATED,black phosphate
+L3191849,"SERR FLANGE BOLT, 3/8 UNC, X1/2"", GR8, GALV",True,0.9151608943939209,"{
+  ""product_type"": ""SERR FLANGE BOLT"",
+  ""material"": ""NOT STATED"",
+  ""size"": ""3/8 UNC"",
+  ""length"": ""1/2\"""",
+  ""grade"": ""GR8"",
+  ""finish"": ""GALV""
+}",,SERR FLANGE BOLT,NOT STATED,3/8 UNC,"1/2""",GR8,GALV
+L3201432,"Pls Supply Gloves Nitrile, S, 6 Mil, Nitrile, Black",True,0.5581381320953369,"{
+  ""product_type"": ""Gloves"",
+  ""material"": ""Nitrile"",
+  ""size"": ""S"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""6 Mil"",
+  ""finish"": ""Black""
+}",,Gloves,Nitrile,S,NOT STATED,6 Mil,Black
+L3182639,"GRND WHL 4-1/2"" 6MM LG AO",True,0.7825894355773926,"{
+  ""product_type"": ""GRND WHL"",
+  ""material"": ""AO"",
+  ""size"": ""4-1/2\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""6MM LG""
+}",,GRND WHL,AO,"4-1/2""",NOT STATED,NOT STATED,6MM LG
+L3172764,URGENT - JOBBER DRILL 3 MM HSS,True,0.5737161636352539,"{
+  ""product_type"": ""JOBBER DRILL"",
+  ""material"": ""HSS"",
+  ""size"": ""3 MM"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,JOBBER DRILL,HSS,3 MM,NOT STATED,NOT STATED,NOT STATED
+L3174938,"ORING, SILICONE, -031",True,1.748903751373291,"{
+  ""product_type"": ""ORING"",
+  ""material"": ""SILICONE"",
+  ""size"": ""-031"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,ORING,SILICONE,-031,NOT STATED,NOT STATED,NOT STATED
+L3198907,"HEX CAPSCREW 1/2""-13 X 3 LG GRADE 2 STEEL HDG",True,1.1201684474945068,"{
+  ""product_type"": ""HEX CAPSCREW"",
+  ""material"": ""STEEL"",
+  ""size"": ""1/2\""-13"",
+  ""length"": ""3\"""",
+  ""grade"": ""GRADE 2"",
+  ""finish"": ""HDG""
+}",,HEX CAPSCREW,STEEL,"1/2""-13","3""",GRADE 2,HDG
+L3174411,"FLAP WHEEL 4-1/2"" 120 GRIT ALUM OXIDE TYPE 29",True,0.7579638957977295,"{
+  ""product_type"": ""FLAP WHEEL"",
+  ""material"": ""ALUM OXIDE"",
+  ""size"": ""4-1/2\"""",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""120 GRIT"",
+  ""finish"": ""NOT STATED""
+}",,FLAP WHEEL,ALUM OXIDE,"4-1/2""",NOT STATED,120 GRIT,NOT STATED
+L3175614,"DEPRESSED CTR WHEEL, 4-1/2"", 6MM LG, TYPE 27, ZA",True,0.6475679874420166,"{
+  ""product_type"": ""DEPRESSED CTR WHEEL"",
+  ""material"": ""ZA"",
+  ""size"": ""4-1/2\"""",
+  ""length"": ""6MM"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""TYPE 27""
+}",,DEPRESSED CTR WHEEL,ZA,"4-1/2""",6MM,NOT STATED,TYPE 27
+L3183790,Sfty Glasses Anti-Fog Pc Indoor/Outdoor,True,0.6127285957336426,"{
+  ""product_type"": ""Sfty Glasses"",
+  ""material"": ""Pc"",
+  ""size"": ""NOT STATED"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""Anti-Fog""
+}",,Sfty Glasses,Pc,NOT STATED,NOT STATED,NOT STATED,Anti-Fog
+L3205895,FLG BOLT S/S 316 X 2IN PLN 316 1/2NC,True,0.9977710247039795,"{
+  ""product_type"": ""FLG BOLT"",
+  ""material"": ""S/S 316"",
+  ""size"": ""1/2NC"",
+  ""length"": ""2IN"",
+  ""grade"": ""316"",
+  ""finish"": ""PLN""
+}",,FLG BOLT,S/S 316,1/2NC,2IN,316,PLN
+L3174876,"oring, -038, epdm",True,0.5338616371154785,"{
+  ""product_type"": ""oring"",
+  ""material"": ""epdm"",
+  ""size"": ""-038"",
+  ""length"": ""NOT STATED"",
+  ""grade"": ""NOT STATED"",
+  ""finish"": ""NOT STATED""
+}",,oring,epdm,-038,NOT STATED,NOT STATED,NOT STATED
